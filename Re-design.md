@@ -8,5 +8,13 @@ But, we can use RedCarpet to "render" markdown into code that we can then turn i
 
 In general, we need to extend RedCarpet to handle our special git urls, and then defer all else to a special renderer:
 
-![Overview](http://yuml.me/d85dea76.png) [Edit](http://yuml.me/edit/d85dea76)
+![Overview](http://yuml.me/d85dea76.png) [Edit Diagram](http://yuml.me/edit/d85dea76)
+
+The general theme seems to be:
+
+1. Turn "bookingit enhanced markdown" into more standard markdown
+2. Turn the standard markdown into some other format
+3. Given that other format, assemble the results
+
+
 
